@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bicol Beyond</title>
+    <link rel="stylesheet" href="bicol.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    </head>
+<body>
+
+    <header class="navbar">
+    <div class="logo-area">
+        <a href="#home" class="nav-1ink" onclick="document.querySelectorAll('.nav-link')[0].click(); return false;"> 
+            <img src="BBlogo.png" alt="Bicol Beyond Logo" class="logo-img">
+        </a>
+    </div> 
+
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox" style="display: none !important;">
+    <label for="menu-toggle" class="hamburger-btn">☰</label>
+
+    <nav class="nav-links-container">
+        <a href="#home" class="nav-link active">HOME</a>
+        <a href="#about" class="nav-link">ABOUT</a>
+        <a href="#destinations" class="nav-link">DESTINATIONS</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+    </nav>
+</header>
+    <main class="viewport-frame">
+
+        <div id="home" class="page-panel active">
+            <div class="hero-view">
+            <div class="hero-overlay">
+            <div class="hero-content">
+            <span class="animate-text">The Land Of Perfect Cone</span>
+            <h1 class="animate-text">BICOL</h1>
+            <p class="hero-desc">Located at the southern tip of Luzon, the Bicol Region is famous for its massive volcanoes, beautiful islands, and delicious food made with coconut milk and chili. Whether you want an exciting outdoor trip or a quiet look into the local culture, Bicol has something special for everyone.</p>
+            <a href="#destinations" class="explore-btn-link">EXPLORE DESTINATION</a>
+            </div>
+        </div>
+    </div>
+    </div>
+
+        <div id="about" class="page-panel background-abstract">
+            <div class="about-split-layout">
+                <div class="about-col">
+                <h2 class="section-main-heading">ABOUT US</h2>
+                <p>Welcome to Beyond Bicol that serves as a comprehensive guide to the natural wonders and exciting activities found throughout the Bicol Region. This website provides clear information on iconic landmarks like Mayon Volcano and various hidden spots across our local provinces. Every section is designed to help travelers find practical details for their next trip, whether they enjoy hiking or visiting the island.</p>
+                <p>The platform focuses on showing the true character of our home through simple descriptions and helpful tips. Visitors can use this site to discover the best places to eat, stay, and explore while learning about Bicolano. Beyond Bicol is a student led Project that offers a personal and dedicated look at the area. The layout is built to be easy to use so that anyone can find the information they need quickly. The webpage aims to make travel planning easier for both locals and tourists. We hope this site inspires you to head out and see everything that Bicol has to offer.</p>
+                </div>
+                <div class="about-col">
+                <h2 class="section-main-heading">MISSION</h2>
+                <p>The main goal of Beyond Bicol is to give a easy guide for everyone whether they're local travelers or tourist that want to visit the Bicol Region This website shows both the famous sights and the quiet, hidden spots to give travelers a full view of Bicol. This focus on sharing helpful tips that make planning a trip simple and easy for every visitor.</p>
+                <p>By showing the natural beauty and adventures in our provinces, the site helps more people learn about our community. This platform is here to connect people with real experiences that show the best of what our region has to offer.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="destinations" class="page-panel background-abstract">
+            <div class="accordion-wrapper">
+                <h2 class="grid-title">DISCOVER DESTINATIONS</h2>
+                
+        <div class="accordion-container">
+                    
+        <div class="accordion-card active" style="background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.7)), url('cagsawa.jpg');">
+            <div class="card-content-wrapper">
+                <div class="card-minimized-title">CAGSAWA RUINS</div>
+                    <div class="card-expanded-view">
+                    <span class="discover-lbl">Discover</span>
+                    <h3>CAGSAWA RUINS</h3>
+                    <p>The Cagsawa Ruins are the iconic remains of a 16th-century Franciscan church in Daraga, Albay, famously destroyed by the 1814 eruption of Mayon Volcano.</p>
+                    <button class="inner-view-btn" data-target="dest-cagsawa">VIEW DETAILS</button>
+                 </div>
+                </div>
+                </div>
+
+        <div class="accordion-card" style="background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.7)), url('caramoan.jpg');">
+        <div class="card-content-wrapper">
+        <div class="card-minimized-title">CARAMOAN ISLAND</div>
+        <div class="card-expanded-view">
+            <span class="discover-lbl">Discover</span>
+            <h3>CARAMOAN ISLAND</h3>
+            <p>A stunning, relatively untouched tropical paradise in Camarines Sur, characterized by dramatic limestone cliffs and powdery white sand beaches.</p>
+            <button class="inner-view-btn" data-target="dest-caramoan">VIEW DETAILS</button>
+            </div>
+        </div>
+    </div>
+
+        <div class="accordion-card" style="background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.7)), url('lake - Copy.webp');">
+         <div class="card-content-wrapper">
+            <div class="card-minimized-title">BULUSAN LAKE</div>
+                <div class="card-expanded-view">
+                <span class="discover-lbl">Discover</span>
+                <h3>BULUSAN LAKE</h3>
+                <p>A serene volcanic crater lake nestled in Sorsogon. Known for its emerald-green waters, lush surrounding rainforest, and kayaking adventures.</p>
+                <button class="inner-view-btn" data-target="dest-bulusan">VIEW DETAILS</button>
+                </div>
+            </div>
+        </div>
+
+         <div class="accordion-card" style="background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.7)), url('calaguas.jpg');">
+             <div class="card-content-wrapper">
+                <div class="card-minimized-title">CALAGUAS ISLAND</div>
+                    <div class="card-expanded-view">
+                     <span class="discover-lbl">Discover</span>
+                     <h3>CALAGUAS ISLAND</h3>
+                    <p>Located in Camarines Norte, Philippines, this pristine, unspoiled paradise is famous for its long stretches of fine white sand.</p>
+                    <button class="inner-view-btn" data-target="dest-calaguas">VIEW DETAILS</button>
+                 </div>
+            </div>
+        </div>
+
+    </div>
+    </div>
+    </div>
+
+       <div id="dest-bulusan" class="page-panel destination-subpage background-abstract">
+    <a href="#destinations" class="back-arrow-btn">&larr;</a>
+    <div class="subpage-container">
+        <h1 class="subpage-title">DISCOVER BULUSAN LAKE</h1>
+        <p class="subpage-intro">Bulusan Lake is a serene 27.6-hectare volcanic crater lake nestled in the heart of the Bulusan Volcano Natural Park in Sorsogon, Philippines. Known for its emerald-green waters, lush surrounding rainforest, and stunning views of the active Bulusan Volcano, it offers activities like kayaking, bird watching, and trekking.</p>
+        
+        <div class="subpage-split">
+            <div class="gallery-column">
+                <div class="column-badge">YOU MUST TRY!</div>
+                <div class="gallery-thumb"><img src="Lake Bulusan 2.JPG" alt="Bulusan Thumbnail 1"></div>
+                <div class="gallery-thumb"><img src="kambal-busay-falls-in-sorsogon.jpg" alt="Bulusan Thumbnail 2"></div>
+                <div class="gallery-thumb"><img src="bulusan56.jpg" alt="Bulusan Thumbnail 3"></div>
+            </div>
+            
+            <div class="activities-column">
+                <div class="column-badge">THINGS TO DO</div>
+                
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="kayak.png" alt="Kayaking Icon"></div>
+                    <div class="activity-details">
+                        <h4>Kayaking and Boating</h4>
+                        <p>Navigate the emerald green lake waters of Bulusan surrounded by dense rainforest.</p>
+                    </div>
+                </div>
+                
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="hiking.png" alt="Trekking Icon"></div>
+                    <div class="activity-details">
+                        <h4>Trekking and Hiking</h4>
+                        <p>Hike the 2.2-km loop trail around the lake, or take on the 7-hour trek to Mt. Bulusan.</p>
+                    </div>
+                </div>
+
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="camera.png" alt="Camera Icon"></div>
+                    <div class="activity-details">
+                        <h4>Nature Photography & Birdwatching</h4>
+                        <p>Spot the Luzon Hornbill and South Luzon Cloud Rat</p>
+                    </div>
+                </div>
+
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="waterfall.png" alt="Waterfall Icon"></div>
+                    <div class="activity-details">
+                        <h4>Waterfall Hopping</h4>
+                        <p>Visit hidden gems like Hidden Falls and Kambal Busay, accessible via forest trekking</p>
+                    </div>
+                </div>
+            </div> </div> </div> </div>
+
+<div id="dest-cagsawa" class="page-panel destination-subpage background-abstract">
+    <a href="#destinations" class="back-arrow-btn">&larr;</a>
+    <div class="subpage-container">
+        <h1 class="subpage-title">DISCOVER CAGSAWA RUINS</h1>
+        <p class="subpage-intro">The Cagsawa Ruins are the iconic remains of a 16th-century Franciscan church famously destroyed by the 1814 eruption of Mayon Volcano.</p>
+        
+        <div class="subpage-split">
+            <div class="gallery-column">
+                <div class="column-badge">YOU MUST TRY!</div>
+                <div class="gallery-thumb"><img src="Sili_Ice_Cream.jpg" alt="Cagsawa Activity 1"></div>
+                <div class="gallery-thumb"><img src="photo_2023-04-19_09-06-21-2-1024x690.jpg" alt="Cagsawa Activity 2"></div>
+                <div class="gallery-thumb"><img src="souvenirs-from-cagsawa-ruins.jpg" alt="Cagsawa Activity 3"></div>
+            </div>
+            
+            <div class="activities-column">
+                <div class="column-badge">THINGS TO DO</div>
+                
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="atv.png" alt="ATV Icon"></div>
+                    <div class="activity-details">
+                        <h4>ATV Adventure Tours</h4>
+                        <p>Rent ATVs at the park to navigate rocky trails toward the lava front at the base of the volcano.</p>
+                    </div>
+                </div> <div class="activity-row-card">
+                    <div class="activity-icon"><img src="museum.png" alt="Museum Icon"></div>
+                    <div class="activity-details">
+                        <h4>Cagsawa National Museum</h4>
+                        <p>Visit the on-site museum to see geological, archeological, and photographic exhibits.</p>
+                    </div>
+                </div>
+
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="cutlery.png" alt="Cutlery Icon"></div>
+                    <div class="activity-details">
+                        <h4>Try Local Foods</h4>
+                        <p>Sample unique chili ice cream and local delicacies from on-site, in-person vendors</p>
+                    </div>
+                </div>
+
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="church.png" alt="Church Icon"></div>
+                    <div class="activity-details">
+                        <h4>Daraga Church</h4>
+                        <p>Visit the nearby 18th-century church</p>
+                    </div>
+                </div>
+            </div> </div> </div> </div>
+
+<div id="dest-caramoan" class="page-panel destination-subpage background-abstract">
+    <a href="#destinations" class="back-arrow-btn">&larr;</a>
+    <div class="subpage-container">
+        <h1 class="subpage-title">DISCOVER CARAMOAN ISLAND</h1>
+        <p class="subpage-intro">The Caramoan Islands in Camarines Sur are characterized by dramatic limestone cliffs, powdery white sand beaches, and crystal-clear turquoise waters.</p>
+        
+        <div class="subpage-split">
+            <div class="gallery-column">
+                <div class="column-badge">YOU MUST TRY!</div>
+                <div class="gallery-thumb"><img src="caramoan-1.jpg" alt="Caramoan Activity 1"></div>
+                <div class="gallery-thumb"><img src="18274303185_96f64ec4f7_z.jpg" alt="Caramoan Activity 2"></div>
+                <div class="gallery-thumb"><img src="images.jpg" alt="Caramoan Activity 3"></div>  
+            </div>
+
+            <div class="activities-column">
+                <div class="column-badge">THINGS TO DO</div>
+                
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="tent.png" alt="Tent Icon"></div>
+                    <div class="activity-details">
+                        <h4>Beach Camping</h4>
+                        <p>Experience the ultimate island vibe by camping on quiet, secluded beaches under a canopy of stars.</p>
+                    </div>
+                </div>
+
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="cave.png" alt="Cave Icon"></div>
+                    <div class="activity-details">
+                        <h4>Caving and Hiking</h4>
+                        <p>Visit Umang Cave for unique rock formations or hike to the Tugawe Cove Lighthouse for 360-degree views.</p>
+                    </div>
+                </div>
+
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="climbing.png" alt="Climbing Icon"></div>
+                    <div class="activity-details">
+                        <h4>Limestone Cliff Climbing</h4>
+                        <p>Challenge yourself with rock climbing on the iconic jagged walls of Matukad Island for a panoramic view.</p>
+                    </div>
+                </div>
+
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="man.png" alt="Relaxing Icon"></div>
+                    <div class="activity-details">
+                        <h4>Sandbar Relaxing</h4>
+                        <p>Spend time on the vast Manlawi Sandbar, a stunning stretch of white sand that often features floating cottages</p>
+                    </div>
+                </div>
+            </div> </div> </div> </div>
+
+
+        <div id="dest-calaguas" class="page-panel destination-subpage background-abstract">
+                <a href="#destinations" class="back-arrow-btn">&larr;</a>
+                <div class="subpage-container">
+        <h1 class="subpage-title">DISCOVER CALAGUAS ISLAND</h1>
+        <p class="subpage-intro">Calaguas Islands, located in Camarines Norte, Philippines, is a pristine, unspoiled paradise famous for its powdery white sand, crystal-clear turquoise waters, and peaceful beach environments.</p>
+        
+        <div class="subpage-split">
+            <div class="gallery-column">
+                <div class="column-badge">YOU MUST TRY!</div>
+                <div class="gallery-thumb"><img src="img_4932-0.webp" alt="Calaguas-2"></div>
+                <div class="gallery-thumb"><img src="Coral Garden in Calaguas-min.jpg" alt="Calaguas Crystal Clear Water"></div>
+                <div class="gallery-thumb"><img src="calaguas-island.jpg" alt="Calaguas S"></div>
+            </div>
+            
+            <div class="activities-column">
+                <div class="column-badge">THINGS TO DO</div>
+                
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="diving.png" alt="Snorkeling Icon"></div>
+                    <div class="activity-details">
+                        <h4>Snorkeling & Swimming</h4>
+                        <p>Explore vibrant coral gardens and swim in crystal-clear waters where the tides remain mild and peaceful.</p>
+                    </div>
+                </div>
+                
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="hiking.png" alt="Island Trekking Icon"></div>
+                    <div class="activity-details">
+                        <h4>Hill Trekking</h4>
+                        <p>Hike up the rolling hills of Tinaga Island to get a breathtaking panoramic view of the entire long beach crescent.</p>
+                    </div>
+                </div>
+
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="tent.png" alt="Camping Icon"></div>
+                    <div class="activity-details">
+                        <h4>Island Camping</h4>
+                        <p>Pitch a tent on Mahabang Buhangin beach and disconnect entirely while enjoying an evening under the stars.</p>
+                    </div>
+                </div>
+
+                <div class="activity-row-card">
+                    <div class="activity-icon"><img src="camera.png" alt="Sunset Photography Icon"></div>
+                    <div class="activity-details">
+                        <h4>Sunset Photography</h4>
+                        <p>Capture beautiful golden hour shots across the wide, pristine white sand shorelines.</p>
+                    </div>
+                </div>
+            </div> </div> </div> </div>
+       
+
+
+<div id="contact" class="page-panel background-abstract">
+    <div class="contact-layout-container">
+        
+        <div class="contact-form-wrapper">
+            <h2 class="form-title">LET'S CONNECT</h2>
+            <p class="form-subtitle">Share your travel experiences or ask questions about the Bicol Region below.</p>
+            
+            <form id="fb-form">
+                <div class="form-row-split">
+                    <div class="form-field-group">
+                        <label for="f-name">FIRST NAME</label>
+                        <input type="text" id="f-name" placeholder="Your first name" required>
+                    </div>
+                    <div class="form-field-group">
+                        <label for="l-name">LAST NAME</label>
+                        <input type="text" id="l-name" placeholder="Your last name" required>
+                    </div>
+                </div>
+
+                <div class="form-field-group">
+                    <label for="email">EMAIL ADDRESS</label>
+                    <input type="email" id="email" placeholder="Your email address" required>
+                </div>
+
+                <div class="form-field-group">
+                    <label for="msg">YOUR COMMENT / MESSAGE</label>
+                    <textarea id="msg" rows="4" placeholder="Write your thoughts here" required></textarea>
+                </div>
+
+                <button type="submit" class="form-submit-btn">SUBMIT COMMENT</button>
+            </form>
+        </div>
+
+        <div class="comments-sidebar">
+            <h3 class="sidebar-heading">COMMUNITY FEED</h3>
+            <hr class="sidebar-divider">
+            <div class="comments-feed-list" id="feed-out">
+                <div class="comment-item placeholder-item">
+                    <p class="comment-msg">No messages left yet. Be the first to leave a comment on the left side!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="ct-bottom">
+        <div class="f-socials">
+            <a href="https://www.facebook.com" class="s-btn"><img src="instagram.png" alt="IG"></a>
+            <a href="https://www.instagram.com" class="s-btn"><img src="tiktok.png" alt="TT"></a>
+            <a href="https://www.tiktok.com" class="s-btn"><img src="facebook.png" alt="FB"></a>
+        </div>
+
+        <footer class="ft-credits">
+            <p>&copy 2026 Beyond Bicol | A School Project by Richelle Samuela B. Salmo - Camarines Sur Polytechnic Colleges</p>
+            <p>All images and media used are for educational purposes. All images belong to their respective and rightful owners</p>
+        </footer>
+    </div>
+</div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
